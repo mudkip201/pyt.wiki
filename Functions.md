@@ -141,3 +141,4 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |≡ | If x is an array, are all elements of x equal?; otherwise, are all of the elements on the stack equal? |
 |‼ | If x is an integer, x double-factorial; otherwise, does the same for each element of x |
 |` | Indicator for looping |
+|⦋ | Gets the item at index x from y |
