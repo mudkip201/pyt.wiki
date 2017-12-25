@@ -91,37 +91,37 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ĩ | Interprets y as a base-x string |
 |Ɩ | Casts x to an integer |
 |ǰ | If x is a list, joins the elements of x with no delimiters; otherwise, joins everything in the stack with no delimiters |
-|Ḷ |  |
-|Ļ |  |
-|Ľ |  |
-|Ĺ |  |
-|Ł |  |
-|Ŀ |  |
-|ļ |  |
-|ɬ |  |
-|ɫ |  |
-|ł |  |
-|ɳ |  |
-|Ṕ |  |
-|Ƥ |  |
-|Ƿ |  |
-|Ҏ |  |
-|ᑭ |  |
-|₽ |  |
-|ṕ |  |
-|ƥ |  |
-|ṗ |  |
-|ƿ |  |
-|ϼ |  |
-|ҏ |  |
-|₱ |  |
-|Ř |  |
-|ɽ |  |
-|ɾ |  |
-|ɹ |  |
-|ʀ |  |
-|ř |  |
-|ŕ |  |
+|Ḷ | If x is an integer, returns the base-10 log of x; otherwise, does the same for each element in x |
+|Ļ | If x is an integer, returns ln(x); otherwise, does the same for each element in x |
+|Ľ | If y is an integer, returns the base-x log of y; otherwise, does the same for each element in y |
+|Ĺ | Returns y/GCD(x,y) |
+|Ł | If x is an array, returns the length of x; otherwise, returns the size of the stack |
+|Ŀ | Returns the xth Lucas number |
+|ļ | If x is an integer, returns the base-2 log of x; otherwise, does the same for each element in x |
+|ɬ | Appends the string containing the letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz") |
+|ɫ | Appends the string containing the lowercase letters (i.e., 'abcdefghijklmnopqrstuvwxyz') |
+|ł | If the top of the stack is not 0, go back to the last '`' seen |
+|ɳ | Appends the string containing the digits (i.e., '0123456789') |
+|Ṕ | If y is an integer, prints y as a base-x number, followed by a newline character; otherwise, prints each element of y as a base-x number, and then prints a newline character |
+|Ƥ | Prints x, followed by a newline character |
+|Ƿ | If y is an integer, prints y as a binary number, followed by a newline character; otherwise, prints each element of y as a binary number, and then prints a newline character |
+|Ҏ | Returns the product of the digits of x |
+|ᑭ | Unimplemented |
+|₽ | Is x a palindrome? |
+|ṕ | If y is an integer, prints y as a base-x number; otherwise, prints each element of y as a base-x number |
+|ƥ | Prints x |
+|ṗ | Is x prime? |
+|ƿ | If y is an integer, prints y as a binary number; otherwise, prints each element of y as a binary number |
+|ϼ | Returns the distinct prime factors of x |
+|ҏ | palindromizes x (e.g., if x="abe", returns "abeeba") |
+|₱ | yPx |
+|Ř | Returns the array [y,y+1,...,x] |
+|ɽ | Returns a random 32-bit integer |
+|ɾ | Returns a random integer in the range [y,x) |
+|ɹ | Returns a random bit |
+|ʀ | If x is an array, returns a random element of x |
+|ř | Returns the array [1,2,...,x] |
+|ŕ | Pops the top element of the stack and does nothing with it |
 |Ş |  |
 |Š |  |
 |Ŝ |  |
