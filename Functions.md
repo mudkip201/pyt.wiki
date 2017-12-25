@@ -122,21 +122,21 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ʀ | If x is an array, returns a random element of x |
 |ř | Returns the array [1,2,...,x] |
 |ŕ | Pops the top element of the stack and does nothing with it |
-|Ş |  |
-|Š |  |
-|Ŝ |  |
-|Ś |  |
-|Ș |  |
-|ş |  |
-|ŝ |  |
-|š |  |
-|Ť |  |
-|Ŧ |  |
-|ť |  |
-|ŧ |  |
-|Ụ |  |
-|ʊ |  |
-|Ž |  |
-|≡ |  |
-|‼ |  |
-|` |  |
+|Ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
+|Š | If x is a number, returns sinh(x); otherwise, does the same for each element in x |
+|Ŝ | If x is a number, returns arcsinh(x); otherwise, does the same for each element in x |
+|Ś | Sums the digits of x |
+|Ș | Reverses the last x items of the stack (e.g., if x is 2, then it switches y and z) |
+|ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
+|ŝ | If x is a number, returns arcsin(x); otherwise, does the same for each element in x |
+|š | If x is a number, returns sin(x); otherwise, does the same for each element in x |
+|Ť | If x is a number, returns tanh(x); otherwise, does the same for each element in x |
+|Ŧ | If x is a number, returns arctanh(x); otherwise, does the same for each element in x |
+|ť | If x is a number, returns tan(x); otherwise, does the same for each element in x |
+|ŧ | If x is a number, returns arctan(x); otherwise, does the same for each element in x |
+|Ụ | If x is an array, returns the unique elements of x; otherwise, returns the unique elements of the stack |
+|ʊ | Returns the string containing the uppercase letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') |
+|Ž | Interleaves the elements of x and y (e.g., if x=[x0,x1,x2] and y=[y0,y1,y2], returns [x0,y0,x1,y1,x2,y2]) |
+|≡ | If x is an array, are all elements of x equal?; otherwise, are all of the elements on the stack equal? |
+|‼ | If x is an integer, x double-factorial; otherwise, does the same for each element of x |
+|` | Indicator for looping |
