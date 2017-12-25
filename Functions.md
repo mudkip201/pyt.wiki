@@ -40,9 +40,9 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |↔ | If x is an array, reverse the order of the elements of x; otherwise, reverse the order of the stack|
 |⇹ | Swap x and y |
 |¬ | If x is an array, negates x element-wise; otherwise, negates x |
-|^ | If y is an array, raise y to the x power element-wise; otherwise, y^x |
-|« | If y is an array, bit-shift each element of y left by x places; otherwise, bit-shift y left by x places |
-|» | If y is an array, bit-shift each element of y right by x places; otherwise, bit-shift y right by x places |
+|^ | If y is an array, raises y to the x power element-wise; if x is an array, and y is not, then raises y to the power of each element of x; otherwise, y^x |
+|« | If y is an array, bit-shifts each element of y left by x places; otherwise, bit-shifts y left by x places |
+|» | If y is an array, bit-shifts each element of y right by x places; otherwise, bit-shifts y right by x places |
 |≤ | Is y<=x? |
 |≥ | Is y>=x? |
 |< | Is y<x? |
