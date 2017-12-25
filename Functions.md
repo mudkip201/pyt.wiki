@@ -122,6 +122,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ʀ | If x is an array, returns a random element of x |
 |ř | Returns the array [1,2,...,x] |
 |ŕ | Pops the top element of the stack and does nothing with it |
+|ṛ | Returns a random float in [0,1) |
 |Ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
 |Š | If x is a number, returns sinh(x); otherwise, does the same for each element in x |
 |Ŝ | If x is a number, returns arcsinh(x); otherwise, does the same for each element in x |
