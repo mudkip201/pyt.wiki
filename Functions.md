@@ -73,6 +73,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |‰ | Returns [floor(y/x), y%x] - integer division and remainder |
 |× |  |
 |Å | Absolute value of x |
+|ą | Turns x into an array of digits |
 |Ç | If x is a number, returns arccosh(x); otherwise, does the same for each element in x |
 |Č | If x is a number, returns cosh(x); otherwise, does the same for each element in x |
 |Ƈ | Returns the unicode character with codepoint x |
