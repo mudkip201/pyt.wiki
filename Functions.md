@@ -74,6 +74,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |× |  |
 |Å | Absolute value of x |
 |ą | Turns x into an array of digits |
+|á | Moves contents of the stack into an array, and pushes the array onto the stack |
 |Ç | If x is a number, returns arccosh(x); otherwise, does the same for each element in x |
 |Č | If x is a number, returns cosh(x); otherwise, does the same for each element in x |
 |Ƈ | Returns the unicode character with codepoint x |
