@@ -84,6 +84,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |č | Returns cos(x)§ |
 |¢ | Returns 1-x§ |
 |ć | yCx† |
+|ð | Returns the list of divisors of x§ |
 |ḋ | Returns the list of prime factors of x§ |
 |₫ | Reverses the order of the digits in x |
 |Đ | Pushes x onto the stack twice |
