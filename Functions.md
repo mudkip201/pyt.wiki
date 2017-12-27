@@ -112,7 +112,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ƥ | Prints x, followed by a newline character |
 |Ƿ | Prints x as a binary number, followed by a newline character§ |
 |Ҏ | Returns the product of the digits of x |
-|ᑭ | Unimplemented |
+|ᑭ | Returns the yth x-gonal number† |
 |₽ | Is x a palindrome? |
 |ṕ | Prints y as a base-x number† |
 |ƥ | Prints x |
