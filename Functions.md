@@ -116,6 +116,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ҏ | Returns the product of the digits of x |
 |ᑭ | Returns the yth x-gonal number† |
 |₽ | Is x a palindrome? |
+|Ṗ | x^x§ |
 |ṕ | Prints y as a base-x number† |
 |ƥ | Prints x |
 |ṗ | Is x prime?§ |
