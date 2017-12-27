@@ -8,8 +8,8 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |µ | If x is an array, gets its mean; otherwise, gets the mean of the stack |
 |Ṁ | If x is an array, gets its median; otherwise, gets the median of the stack |
 |Ϻ | If x is an array, gets its mode; otherwise, gets the mode of the stack - only returns one item (the smallest) |
-|² | If x is a number, squares the number; otherwise, squares each element in the array |
-|³ | If x is a number, cubes the number; otherwise, cubes each element in the array |
+|² | x^2§ |
+|³ | x^3§ |
 |¹ | x^11§ |
 |⁰ | x^10§ |
 |⁴ | x^4§ |
