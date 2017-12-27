@@ -106,6 +106,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ɬ | Appends the string containing the letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz") |
 |ɫ | Appends the string containing the lowercase letters (i.e., 'abcdefghijklmnopqrstuvwxyz') |
 |ł | If the top of the stack is not 0, go back to the last '`' seen |
+|ɯ | Returns the modular inverse of y for modulus x† |
 |ɳ | Appends the string containing the digits (i.e., '0123456789') |
 |Ṕ | Prints y as a base-x number, followed by a newline character† |
 |Ƥ | Prints x, followed by a newline character |
