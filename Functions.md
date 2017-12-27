@@ -67,6 +67,8 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |∨ | Logical OR† |
 |⊼ | Logical NAND† |
 |⊽ | Logical NOR† |
+|⊻ | Logical XOR† |
+|⊙ | Logical XNOR† |
 |⌊ | Returns the floor of x§ |
 |⌈ | Returns the ceiling of x§ |
 |⎶ | Returns the nearest integer to x§ |
