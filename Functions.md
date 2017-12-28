@@ -3,15 +3,10 @@ For this chart, the top three items on the stack, in order, are x,y,z
 
 | Symbol | Function |
 |--------|----------|
-|Ʃ | If x is an array, sum its elements; otherwise, sum everything on the stack |
-|Π | If x is an array, multiplies its elements; otherwise, multiplies everything on the stack |
-|µ | If x is an array, gets its mean; otherwise, gets the mean of the stack |
-|Ṁ | If x is an array, gets its median; otherwise, gets the median of the stack |
-|Ϻ | If x is an array, gets its mode; otherwise, gets the mode of the stack - only returns one item (the smallest) |
+|⁰ | x^10§ |
+|¹ | x^11§ |
 |² | x^2§ |
 |³ | x^3§ |
-|¹ | x^11§ |
-|⁰ | x^10§ |
 |⁴ | x^4§ |
 |⁵ | x^5§ |
 |⁶ | x^6§ |
@@ -87,10 +82,11 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |¢ | Returns 1-x§ |
 |ć | yCx† |
 |ĉ | Clears the stack |
+|ɔ | Counts the number of occurrences of y in x§ |
+|Đ | Pushes x onto the stack twice |
 |ð | Returns the list of divisors of x§ |
 |ḋ | Returns the list of prime factors of x§ |
 |₫ | Reverses the order of the digits in x |
-|Đ | Pushes x onto the stack twice |
 |ǝ | e^x |
 |Ḟ | Returns the xth Fibonacci number§ |
 |Ǥ | Returns the GCD of x and y† |
@@ -108,6 +104,8 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ɬ | Appends the string containing the letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz") |
 |ɫ | Appends the string containing the lowercase letters (i.e., 'abcdefghijklmnopqrstuvwxyz') |
 |ł | If the top of the stack is not 0, go back to the last '`' seen |
+|Ṁ | If x is an array, gets its median; otherwise, gets the median of the stack |
+|Ϻ | If x is an array, gets its mode; otherwise, gets the mode of the stack - only returns one item (the smallest) |
 |ɯ | Returns the modular inverse of y for modulus x† |
 |ɳ | Appends the string containing the digits (i.e., '0123456789') |
 |Ṕ | Prints y as a base-x number, followed by a newline character† |
@@ -147,6 +145,9 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ụ | If x is an array, returns the unique elements of x; otherwise, returns the unique elements of the stack |
 |ʊ | Returns the string containing the uppercase letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') |
 |Ž | Interleaves the elements of x and y (e.g., if x=[x0,x1,x2] and y=[y0,y1,y2], returns [x0,y0,x1,y1,x2,y2]) |
+|µ | If x is an array, gets its mean; otherwise, gets the mean of the stack |
+|Π | If x is an array, multiplies its elements; otherwise, multiplies everything on the stack |
+|Ʃ | If x is an array, sum its elements; otherwise, sum everything on the stack |
 |≡ | If x is an array, are all elements of x equal?; otherwise, are all of the elements on the stack equal? |
 |‼ | x double-factorial§ |
 |` | Indicator for looping |
