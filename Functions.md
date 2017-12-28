@@ -89,6 +89,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |₫ | Reverses the order of the digits in x |
 |ǝ | e^x |
 |Ḟ | Returns the xth Fibonacci number§ |
+|ᵮ | Converts to float§ |
 |Ǥ | Returns the GCD of x and y† |
 |Ħ | Returns the Hamming weight of a number in binary§ |
 |Ĩ | Interprets y as a base-x string† |
@@ -115,13 +116,14 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ᑭ | Returns the yth x-gonal number† |
 |₽ | Is x a palindrome? |
 |Ṗ | x^x§ |
+|₱ | yPx† |
 |ṕ | Prints y as a base-x number† |
 |ƥ | Prints x |
 |ṗ | Is x prime?§ |
 |ƿ | Prints x as a binary number§ |
 |ϼ | Returns the distinct prime factors of x§ |
 |ҏ | Palindromizes x (e.g., if x="abe", returns "abeeba"; also, if x=[1,2,3], returns [1,2,3,3,2,1]) |
-|₱ | yPx† |
+|ᵱ | Returns the partition number of x§ |
 |Ř | Returns the array [y,y+1,...,x] |
 |ɽ | Returns a random 32-bit integer |
 |ɾ | Returns a random integer in the range [y,x) |
