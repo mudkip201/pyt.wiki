@@ -8,7 +8,3 @@ To run code written in Pyt, you'll currently need to start a python file with:
 Then, to run the code, you'll need to do:
 
     interpreter2.parse(u"<code here>",[])
-
-
-
-A version that allows you to run code from a file is in the works.
