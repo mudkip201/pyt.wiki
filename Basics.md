@@ -3,8 +3,7 @@ If you are going to write code in Pyt, you'll need Python 2.7.13, numpy, and sci
 
 There are two ways to run code in Pyt.
 
-1. Inline in another python file
-
+1. Inline in another python file  
 Start a python file with:
 
     # -*- coding: utf-8 -*-
