@@ -148,6 +148,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ụ | If x is an array, returns the unique elements of x; otherwise, returns the unique elements of the stack |
 |ʊ | Returns the string containing the uppercase letters (i.e., 'ABCDEFGHIJKLMNOPQRSTUVWXYZ') |
 |Ž | Interleaves the elements of x and y (e.g., if x=[x0,x1,x2] and y=[y0,y1,y2], returns [x0,y0,x1,y1,x2,y2]) |
+|ž | Removes all instances of 0 from x, where x is a list |
 |µ | If x is an array, gets its mean; otherwise, gets the mean of the stack |
 |Π | If x is an array, multiplies its elements; otherwise, multiplies everything on the stack |
 |Ʃ | If x is an array, sum its elements; otherwise, sum everything on the stack |
