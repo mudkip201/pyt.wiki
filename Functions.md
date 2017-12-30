@@ -70,7 +70,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |‰ | Returns [floor(y/x), y%x] - integer division and remainder† |
 |× | Cartesian product of y and x |
 |Å | Absolute value of x§ |
-|Ą | Pushes the elements of x onto the stack (e.g., if x=[0,1,2,3], then 0,1,2,3 are pushed onto the stack in order |
+|Á | Pushes the elements of x onto the stack (e.g., if x=[0,1,2,3], then 0,1,2,3 are pushed onto the stack in order |
 |ą | Turns x into an array of digits |
 |á | Moves contents of the stack into an array§ |
 |ɓ | Converts int(x) to a binary string (e.g., 5 becomes 101)§ |
