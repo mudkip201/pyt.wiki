@@ -158,6 +158,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |⦋ | Gets the item at index x from y |
 |⁺ | Increments x§ |
 |⁻ | Decrements x§ |
+|⑴ | Pushes an array consisting of x 1's (e.g., if x=3, then pushes [1,1,1]) |
 
 
 † If x is an array and y is not, returns [oper(x0,y), oper(x1,y), ...]. If y is an array and x is not, returns [oper(x,y0),oper(x,y1), ...]. If x and y are arrays, then returns [oper(x0,y0), oper(x1,y1), ..., oper(xk,yk)] where k=min(len(x),len(y)).
