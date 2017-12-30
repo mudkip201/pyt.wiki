@@ -142,6 +142,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |š | Returns sin(x)§ |
 |Ť | Returns tanh(x)§ |
 |Ŧ | Returns arctanh(x)§ |
+|Ț | Returns φ(x), where φ is Euler's totient function§ |
 |ť | Returns tan(x)§ |
 |ŧ | Returns arctan(x)§ |
 |Ụ | If x is an array, returns the unique elements of x; otherwise, returns the unique elements of the stack |
