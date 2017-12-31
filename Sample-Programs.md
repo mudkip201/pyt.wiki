@@ -6,23 +6,23 @@ Sample programs
 
 []( )
 
-    89*9⁺²⁺9⁺²8+Đ6²⁺3*2⁵9²6+6²⁺3*92+²7-9⁺²8+9⁺²2⁵⁺áƇǰ
+    89*9⁺²⁺Đ7+ĐĐ3+2⁵9²6+6²⁺3*Đ3+Đ6-9⁺²2⁵⁺áƇǰ
 
 Explanation:
 
-    89*                                                                 Pushes 72 ('H')
-       9⁺²⁺                                                             Pushes 101 ('e')
-           9⁺²8+                                                        Pushes 108 ('l')
-                Đ                                                       Duplicates 108 ('l')
-                  6²⁺3*                                                 Pushes 111 ('o')
-                       2⁵                                               Pushes 32 (' ')
-                         9²6+                                           Pushes 87 ('W')
-                             6²⁺3*                                      Pushes 111 ('o')
-                                  92+²7-                                Pushes 114 ('r')
-                                        9⁺²8+                           Pushes 108 ('l')
-                                             9⁺²                        Pushes 100 ('d')
-                                                2⁵⁺                     Pushes 33 ('!')
-                                                   á                    Replaces the stack with an array containing the stack's contents
-                                                    Ƈ                   Cast to unicode characters
-                                                     ǰ                  Join strings
-                                                                        Implicit print
+    89*                                                        Pushes 72 ('H')
+       9⁺²⁺                                                    Pushes 101 ('e')
+           Đ7+                                                 Duplicates 101, then adds 7 ('l')
+              Đ                                                Duplicates 108 ('l')
+                Đ3+                                            Duplicates 108, then adds 3 ('o')
+                   2⁵                                          Pushes 32 (' ')
+                     9²6+                                      Pushes 87 ('W')
+                         6²⁺3*                                 Pushes 111 ('o')
+                              Đ3+                              Duplicates 111, then adds 3 ('r')
+                                 Đ6-                           Duplicates 114, then subtracts 6 ('l')
+                                    9⁺²                        Pushes 100 ('d')
+                                       2⁵⁺                     Pushes 33 ('!')
+                                          á                    Replaces the stack with an array containing the stack's contents
+                                           Ƈ                   Cast to unicode characters
+                                            ǰ                  Join strings
+                                                               Implicit print
