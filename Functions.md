@@ -47,7 +47,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |√ | Square root of x§ |
 |∛ | Cube root of x§ |
 |∜ | Fourth root of x§ |
-|∈ | Is y in x?§ |
+|∈ | Is y in x?§§ |
 |~ | -x§ |
 |˜ | unsigned two's-complement of x (e.g., if x is 5, then ˜x is 3)§ |
 |% | y mod x† |
@@ -83,7 +83,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |¢ | Returns 1-x§ |
 |ć | yCx† |
 |ĉ | Clears the stack |
-|ɔ | Counts the number of occurrences of y in x§ |
+|ɔ | Counts the number of occurrences of y in x§§ |
 |Đ | Pushes x onto the stack twice |
 |ð | Returns the list of divisors of x§ |
 |ḋ | Returns the list of prime factors of x§ |
@@ -170,3 +170,5 @@ For this chart, the top three items on the stack, in order, are x,y,z
 
 
 § If x is an array, returns [oper(x0),oper(x1),...].
+
+§§ If y is an array, returns [oper(y0,x), oper(y1,x),...]
