@@ -1,7 +1,7 @@
 If you are going to write code in Pyt, you'll need Python 2.7.13, numpy, and scipy.
 
 
-There are two ways to run code in Pyt.
+There are two ways to run code in Pyt. It currently only handles when the code is in UTF-8, but an interpreter for when the code is encoded à la [the code page](https://github.com/mudkip201/pyt/wiki/Codepage) is in the works.
 
 ***
 
