@@ -118,6 +118,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |₽ | Is x a palindrome? |
 |Ṗ | x^x§ |
 |₱ | yPx† |
+|ᒆ | Pushes all permutations of x onto the stack |
 |ṕ | Prints y as a base-x number† |
 |ƥ | Prints x |
 |ṗ | Is x prime?§ |
@@ -159,6 +160,8 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |⦋ | Gets the item at index x from y |
 |⁺ | Increments x§ |
 |⁻ | Decrements x§ |
+|₊ | Returns the sums of adjacent elements in x (e.g., if x=[1,2,3,4,5], then it returns [3,5,7,9]) |
+|₋ | Returns the differences between adjacent elements in x (e.g., if x=[1,2,3,4,5], then it returns [1,1,1,1]) |
 |⑴ | Pushes an array consisting of x 1's (e.g., if x=3, then pushes [1,1,1]) |
 
 
