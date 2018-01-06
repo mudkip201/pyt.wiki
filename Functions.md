@@ -88,7 +88,8 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ð | Returns the list of divisors of x§ |
 |ḋ | Returns the list of prime factors of x§ |
 |₫ | Reverses the order of the digits in x |
-|ǝ | e^x |
+|ǝ | e^x§ |
+|ᴇ | 10^x§ |
 |Ḟ | Returns the xth Fibonacci number§ |
 |ᵮ | Converts to float§ |
 |Ǥ | Returns the GCD of x and y† |
