@@ -24,7 +24,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |₈ | x/8§ |
 |₉ | x/9§ |
 |Ƨ | If x is an array, every second element of x; otherwise, every second item on the stack |
-|° | z^y mod x† |
+|° | z^y mod x†† |
 |\| | Does x divide y?† |
 |! | x factorial§ |
 |÷ | Integer division of y by x† |
@@ -169,6 +169,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 
 † If x is an array and y is not, returns [oper(x0,y), oper(x1,y), ...]. If y is an array and x is not, returns [oper(x,y0),oper(x,y1), ...]. If x and y are arrays, then returns [oper(x0,y0), oper(x1,y1), ..., oper(xk,yk)] where k=min(len(x),len(y)).
 
+††Like †, but with x, y, and z
 
 § If x is an array, returns [oper(x0),oper(x1),...].
 
