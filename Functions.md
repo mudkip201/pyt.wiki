@@ -24,13 +24,13 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |₈ | x/8§ |
 |₉ | x/9§ |
 |Ƨ | If x is an array, every second element of x; otherwise, every second item on the stack |
-|° | z^y mod x†† |
+|° | z^y mod x††‡ |
 |\| | Does x divide y?† |
 |! | x factorial§ |
 |÷ | Integer division of y by x† |
 |↑ | If x is an array, gets its maximum; otherwise, gets the maximum of the stack |
 |↓ | If x is an array, gets its minimum; otherwise, gets the minimum of the stack |
-|← | Gets raw input |
+|← | Gets input |
 |↕ | If x is an array, returns [min(x),max(x)] ; otherwise, returns [min(stack),max(stack)] |
 |↔ | If x is an array, reverses the order of the elements of x; otherwise, reverses the order of the stack |
 |⇹ | Swaps x and y |
@@ -49,7 +49,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |∜ | Fourth root of x§ |
 |∈ | Is y in x?§§ |
 |~ | -x§ |
-|˜ | unsigned two's-complement of x (e.g., if x is 5, then ˜x is 3)§ |
+|˜ | unsigned two's-complement of x (e.g., if x is 5, then ˜x is 3)§‡ |
 |% | y mod x† |
 |/ | y/x† |
 |+ | y+x† |
@@ -71,12 +71,12 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |× | Cartesian product of y and x |
 |Å | Absolute value of x§ |
 |Á | Pushes the elements of x onto the stack (e.g., if x=[0,1,2,3], then 0,1,2,3 are pushed onto the stack in order |
-|ą | Turns x into an array of digits |
+|ą | Turns x into an array of digits‡ |
 |á | Moves contents of the stack into an array§ |
 |ɓ | Converts int(x) to a binary string (e.g., 5 becomes 101)§ |
 |Ç | Returns arccosh(x)§ |
 |Č | Returns cosh(x)§ |
-|Ƈ | Returns the unicode character with codepoint x§ |
+|Ƈ | Returns the unicode character with codepoint x§‡ |
 |Ć | Returns the xth Catalan number§ |
 |ç | Returns arccos(x)§ |
 |č | Returns cos(x)§ |
@@ -85,22 +85,22 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ĉ | Clears the stack |
 |ɔ | Counts the number of occurrences of y in x§§ |
 |Đ | Pushes x onto the stack twice |
-|ð | Returns the list of divisors of x§ |
-|ḋ | Returns the list of prime factors of x§ |
-|₫ | Reverses the order of the digits in x |
+|ð | Returns the list of divisors of x§‡ |
+|ḋ | Returns the list of prime factors of x§‡ |
+|₫ | Reverses the order of the digits in x‡ |
 |ǝ | e^x§ |
 |ᴇ | 10^x§ |
-|Ḟ | Returns the xth Fibonacci number§ |
+|Ḟ | Returns the xth Fibonacci number§‡ |
 |ᵮ | Converts to float§ |
 |Ǥ | Returns the GCD of x and y† |
-|Ħ | Returns the Hamming weight of a number in binary§ |
-|Ĩ | Interprets y as a base-x string† |
+|Ħ | Returns the Hamming weight of a number in binary§‡ |
+|Ĩ | Interprets y as a base-x string†‡ |
 |Ɩ | Casts x to an integer§ |
 |ǰ | If x is a list, joins the elements of x with no delimiters; otherwise, joins everything in the stack with no delimiters |
 |Ḷ | Returns the base-10 log of x§ |
 |Ļ | Returns ln(x)§ |
 |Ľ | Returns the base-x log of y† |
-|Ĺ | Returns LCM(x,y)† |
+|Ĺ | Returns LCM(x,y)†‡ |
 |Ł | If x is an array, returns the length of x; otherwise, returns the size of the stack |
 |Ŀ | Returns the xth Lucas number§ |
 |ļ | Returns the base-2 log of x§ |
@@ -108,44 +108,44 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ɫ | Appends the string containing the lowercase letters (i.e., 'abcdefghijklmnopqrstuvwxyz') |
 |ł | If the top of the stack is not 0, go back to the last '`' seen |
 |Ṁ | If x is an array, gets its median; otherwise, gets the median of the stack |
-|Ϻ | If x is an array, gets its mode; otherwise, gets the mode of the stack - only returns one item (the smallest) |
-|ɯ | Returns the modular inverse of y for modulus x† |
+|Ϻ | If x is an array, gets its mode; otherwise, gets the mode of the stack - if there are multiple, only returns one item (the smallest) |
+|ɯ | Returns the modular inverse of y for modulus x†‡ |
 |ɳ | Appends the string containing the digits (i.e., '0123456789') |
-|Ṕ | Prints y as a base-x number, followed by a newline character† |
+|Ṕ | Prints y as a base-x number, followed by a newline character†‡ |
 |Ƥ | Prints x, followed by a newline character |
-|Ƿ | Prints x as a binary number, followed by a newline character§ |
+|Ƿ | Prints x as a binary number, followed by a newline character§‡ |
 |Ҏ | Returns the product of the digits of x |
-|ᑭ | Returns the yth x-gonal number† |
+|ᑭ | Returns the yth x-gonal number†‡ |
 |₽ | Is x a palindrome? |
 |Ṗ | x^x§ |
-|₱ | yPx† |
-|ᒆ | Pushes all permutations of x onto the stack |
-|ṕ | Prints y as a base-x number† |
+|₱ | yPx†‡ |
+|ᒆ | Pushes all permutations of x onto the stack as an array |
+|ṕ | Prints y as a base-x number†‡ |
 |ƥ | Prints x |
-|ṗ | Is x prime?§ |
-|ƿ | Prints x as a binary number§ |
-|ϼ | Returns the distinct prime factors of x§ |
+|ṗ | Is x prime?§‡ |
+|ƿ | Prints x as a binary number§‡ |
+|ϼ | Returns the distinct prime factors of x§‡ |
 |ҏ | Palindromizes x (e.g., if x="abe", returns "abeeba"; also, if x=[1,2,3], returns [1,2,3,3,2,1]) |
-|ᵱ | Returns the partition number of x§ |
-|Ř | Returns the array [y,y+1,...,x] |
-|ɽ | Returns a random 32-bit integer |
-|ɾ | Returns a random integer in the range [y,x) |
+|ᵱ | Returns the partition number of x§‡ |
+|Ř | Returns the array [y,y+1,...,x]‡ |
+|ɽ | Returns a random 32-bit integer‡ |
+|ɾ | Returns a random integer in the range [y,x)‡ |
 |ɹ | Returns a random bit |
 |ʀ | If x is an array, returns a random element of x |
-|ř | Returns the array [1,2,...,x] |
+|ř | Returns the array [1,2,...,x]‡ |
 |ŕ | Pops the top element of the stack and does nothing with it |
 |ṛ | Returns a random float in [0,1) |
 |Ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
 |Š | Returns sinh(x)§ |
 |Ŝ | Returns arcsinh(x)§ |
-|Ś | Sums the digits of x |
+|Ś | Sums the digits of x‡ |
 |Ș | If y is an array, reverses the last x items of y; otherwise, reverses the last x items of the stack (e.g., if x is 2, then it switches y and z) |
 |ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
 |ŝ | Returns arcsin(x)§ |
 |š | Returns sin(x)§ |
 |Ť | Returns tanh(x)§ |
 |Ŧ | Returns arctanh(x)§ |
-|Ț | Returns φ(x), where φ is Euler's totient function§ |
+|Ț | Returns φ(x), where φ is Euler's totient function§‡ |
 |ť | Returns tan(x)§ |
 |ŧ | Returns arctan(x)§ |
 |Ụ | If x is an array, returns the unique elements of x; otherwise, returns the unique elements of the stack |
@@ -156,21 +156,23 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Π | If x is an array, multiplies its elements; otherwise, multiplies everything on the stack |
 |Ʃ | If x is an array, sum its elements; otherwise, sum everything on the stack |
 |≡ | If x is an array, are all elements of x equal?; otherwise, are all of the elements on the stack equal? |
-|‼ | x double-factorial§ |
+|‼ | x double-factorial§‡ |
 |` | Indicator for looping |
-|⦋ | Gets the item at index x from y |
+|⦋ | Gets the item at index x from y‡ |
 |⁺ | Increments x§ |
 |⁻ | Decrements x§ |
 |₊ | Returns the sums of adjacent elements in x (e.g., if x=[1,2,3,4,5], then it returns [3,5,7,9]) |
 |₋ | Returns the differences between adjacent elements in x (e.g., if x=[1,2,3,4,5], then it returns [1,1,1,1]) |
-|⑴ | Pushes an array consisting of x 1's (e.g., if x=3, then pushes [1,1,1]) |
+|⑴ | Pushes an array consisting of x 1's (e.g., if x=3, then pushes [1,1,1])‡ |
 |· | Returns the dot product of x and y |
 
 
 † If x is an array and y is not, returns [oper(x0,y), oper(x1,y), ...]. If y is an array and x is not, returns [oper(x,y0),oper(x,y1), ...]. If x and y are arrays, then returns [oper(x0,y0), oper(x1,y1), ..., oper(xk,yk)] where k=min(len(x),len(y)).
 
-††Like †, but with x, y, and z
+††Like †, but with x, y, and z.
 
 § If x is an array, returns [oper(x0),oper(x1),...].
 
 §§ If y is an array, returns [oper(y0,x), oper(y1,x),...]
+
+‡ Casts the inputs to integers if they are floats
