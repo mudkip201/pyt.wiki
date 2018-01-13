@@ -135,12 +135,12 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ř | Returns the array [1,2,...,x]‡ |
 |ŕ | Pops the top element of the stack and does nothing with it |
 |ṛ | Returns a random float in [0,1) |
-|Ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
+|Ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
 |Š | Returns sinh(x)§ |
 |Ŝ | Returns arcsinh(x)§ |
 |Ś | Sums the digits of x‡ |
 |Ș | If y is an array, reverses the last x items of y; otherwise, reverses the last x items of the stack (e.g., if x is 2, then it switches y and z) |
-|ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
+|ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
 |ŝ | Returns arcsin(x)§ |
 |š | Returns sin(x)§ |
 |Ť | Returns tanh(x)§ |
