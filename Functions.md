@@ -165,6 +165,9 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |₋ | Returns the differences between adjacent elements in x (e.g., if x=[1,2,3,4,5], then it returns [1,1,1,1]) |
 |⑴ | Pushes an array consisting of x 1's (e.g., if x=3, then pushes [1,1,1])‡ |
 |· | Returns the dot product of x and y |
+|? | If the top of the stack is 1, continues execution; otherwise, jumps to the next ':' and continues from there |
+|: | The 'Else' in the 'If (...) Then (...) Else (...) - if read, jumps to the next ';' and continues from there |
+|; | The end of an if-then-else construction |
 
 
 † If x is an array and y is not, returns [oper(x0,y), oper(x1,y), ...]. If y is an array and x is not, returns [oper(x,y0),oper(x,y1), ...]. If x and y are arrays, then returns [oper(x0,y0), oper(x1,y1), ..., oper(xk,yk)] where k=min(len(x),len(y)).
