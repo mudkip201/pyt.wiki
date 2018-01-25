@@ -114,7 +114,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ṕ | Prints y as a base-x number, followed by a newline character†‡ |
 |Ƥ | Prints x, followed by a newline character |
 |Ƿ | Prints x as a binary number, followed by a newline character§‡ |
-|Ҏ | Returns the product of the digits of x |
+|Ҏ | Returns the product of the digits of x§‡ |
 |ᑭ | Returns the yth x-gonal number†‡ |
 |₽ | Is x a palindrome? |
 |Ṗ | x^x§ |
@@ -138,7 +138,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
 |Š | Returns sinh(x)§ |
 |Ŝ | Returns arcsinh(x)§ |
-|Ś | Sums the digits of x‡ |
+|Ś | Sums the digits of x‡§ |
 |Ș | If y is an array, reverses the last x items of y; otherwise, reverses the last x items of the stack (e.g., if x is 2, then it switches y and z) |
 |ş | If x is an array, sorts x in ascending order; otherwise, sorts the stack in ascending order |
 |ŝ | Returns arcsin(x)§ |
