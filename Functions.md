@@ -73,6 +73,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |Á | Pushes the elements of x onto the stack (e.g., if x=[0,1,2,3], then 0,1,2,3 are pushed onto the stack in order |
 |ą | Turns x into an array of digits‡ |
 |á | Moves contents of the stack into an array§ |
+|ɐ | Modifier for any function marked with †/†† or §§ * | 
 |ɓ | Converts int(x) to a binary string (e.g., 5 becomes 101)§ |
 |Ç | Returns arccosh(x)§ |
 |Č | Returns cosh(x)§ |
@@ -91,6 +92,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ǝ | e^x§ |
 |ᴇ | 10^x§ |
 |Ḟ | Returns the xth Fibonacci number§‡ |
+|Ƒ | Flattens the array at the top of the stack |
 |ᵮ | Converts to float§ |
 |Ǥ | Returns the GCD of x and y† |
 |Ħ | Returns the Hamming weight of a number in binary§‡ |
@@ -179,3 +181,5 @@ For this chart, the top three items on the stack, in order, are x,y,z
 §§ If y is an array, returns [oper(y0,x), oper(y1,x),...]
 
 ‡ Casts the inputs to integers if they are floats
+
+* If the function is marked by †, then it returns [[oper(x0,y0),oper(x0,y1),...],[oper(x1,y0),oper(x1,y1),...],...]. If the function is marked by ††, then it returns [[[oper(x0,y0,z0),oper(x0,y0,z1),...],[oper(x0,y1,z0),oper(x0,y1,z1),...],...],[[oper(x1,y0,z0),oper(x1,y0,z1),...],[oper(x1,y1,z0),oper(x1,y1,z1),...],...],...], but removes a dimension if the corresponding variable is a number and not a list (e.g., if, for example, z is a number, then it returns [[oper(x0,y0,z),oper(x0,y1,z),...],[oper(x1,y0,z),oper(x1,y1,z),...],...]). If the function is marked by §§, then y must be a list of lists, and it returns [[oper(x0,y0),oper(x0,y1),...],[oper(x1,y0),oper(x1,y1),...],...].
