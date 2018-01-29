@@ -58,12 +58,12 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |△ | Returns the xth triangle number§ |
 |⬠ | Returns the xth pentagonal number§ |
 |⬡ | Returns the xth hexagonal number§ |
-|∧ | Logical AND† |
-|∨ | Logical OR† |
-|⊼ | Logical NAND† |
-|⊽ | Logical NOR† |
-|⊻ | Logical XOR† |
-|⊙ | Logical XNOR† |
+|∧ | Bitwise AND† |
+|∨ | Bitwise OR† |
+|⊼ | Bitwise NAND† |
+|⊽ | Bitwise NOR† |
+|⊻ | Bitwise XOR† |
+|⊙ | Bitwise XNOR† |
 |⌊ | Returns the floor of x§ |
 |⌈ | Returns the ceiling of x§ |
 |⎶ | Returns the nearest integer to x§ |
