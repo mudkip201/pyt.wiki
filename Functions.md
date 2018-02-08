@@ -137,6 +137,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |ř | Returns the array [1,2,...,x] ‡ § |
 |ŕ | Pops the top element of the stack and does nothing with it |
 |ṛ | Returns a random float in [0,1) |
+|ʁ | Modifier character; if the top of the stack is an array, reduces the array using the next character's operation (e.g., if the array is [1,2,3,4], and the operation is '^', then it returns [1,8,81]); otherwise, it reduces the stack using the next character's operation |
 |Ş | If x is an array, sorts x in descending order; otherwise, sorts the stack in descending order |
 |Š | Returns sinh(x) § |
 |Ŝ | Returns arcsinh(x) § |
