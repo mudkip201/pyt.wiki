@@ -71,7 +71,7 @@ For this chart, the top three items on the stack, in order, are x,y,z
 |× | Cartesian product of y and x |
 |Å | Absolute value of x § |
 |Á | Pushes the elements of x onto the stack (e.g., if x=[0,1,2,3], then 0,1,2,3 are pushed onto the stack in order |
-|ą | Turns x into an array of digits ‡ |
+|ą | If x is a number, turns x into an array of digits; if x is a string, turns x into an array of characters ‡ |
 |á | Moves contents of the stack into an array § |
 |ɐ | Modifier for any function marked with †/†† or §§ <ul><li>If the function is marked by †, then it returns [[oper(x0,y0),oper(x0,y1),...],[oper(x1,y0),oper(x1,y1),...],...].</li><li>If the function is marked by ††, then it returns [[[oper(x0,y0,z0),oper(x0,y0,z1),...],[oper(x0,y1,z0),oper(x0,y1,z1),...],...],[[oper(x1,y0,z0),oper(x1,y0,z1),...],[oper(x1,y1,z0),oper(x1,y1,z1),...],...],...], but removes a dimension if the corresponding variable is a number and not a list (e.g., if, for example, z is a number, then it returns [[oper(x0,y0,z),oper(x0,y1,z),...],[oper(x1,y0,z),oper(x1,y1,z),...],...]).</li><li>If the function is marked by §§, then y must be a list of lists, and it returns [[oper(x0,y0),oper(x0,y1),...],[oper(x1,y0),oper(x1,y1),...],...].</li></ul> | 
 |ɓ | Converts int(x) to a binary string (e.g., 5 becomes 101) § |
